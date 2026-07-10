@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>VotaFácilApp</title>
+
+<style>
+
+body{
+
+font-family:Arial;
+
+background:#f4f4f4;
+
+}
+
+.container{
+
+width:420px;
+
+margin:40px auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0px 0px 10px gray;
+
+}
+
+input,select{
+
+width:100%;
+
+padding:10px;
+
+margin-bottom:10px;
+
+}
+
+button{
+
+width:100%;
+
+padding:12px;
+
+background:#1b8f3d;
+
+color:white;
+
+border:none;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#146d2f;
+
+}
+
+h2{
+
+text-align:center;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Registro de Usuarios</h2>
+
+<form action="UsuarioServlet" method="post">
+
+<input type="text" name="nombre" placeholder="Nombre" required>
+
+<input type="text" name="apellido" placeholder="Apellido" required>
+
+<input type="text" name="documento" placeholder="Documento" required>
+
+<input type="email" name="email" placeholder="Correo electrónico" required>
+
+<input type="text" name="telefono" placeholder="Teléfono" required>
+
+<input type="password" name="password" placeholder="Contraseña" required>
+
+<select name="rol">
+
+<option value="1">Administrador</option>
+
+<option value="2">Residente</option>
+
+</select>
+
+<button type="submit">
+    Registrar Usuario
+</button>
+
+</form>
+
+<br>
+
+<a href="ListarUsuariosServlet">
+    <button type="button">
+        Consultar Usuarios
+    </button>
+</a>
+
+</div>
+
+</body>
+
+</html>
